@@ -4,9 +4,9 @@ You can use zCatch settings.
 
 The following settings were introduced with zCatch/TeeVi:
 
-         Setting	Default value	Valid values	Description    
+ Setting|Default value | Valid values | Description    
 `sv_last_standing_players`	`5`	`2-16`	`How many players are needed to have last standing rounds`  
-`sv_bot_detection`	         `0`	`0-3`	> `Bot detection (0=off, 1=fast aim, 2=follow, 3=all)`  
+`sv_bot_detection`	         `0`	`0-3`   `Bot detection (0=off, 1=fast aim, 2=follow, 3=all)`  
 
 **_Warning: This is highly experimental! Don't trust the bot detection!_**  
 
